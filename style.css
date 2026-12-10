@@ -1,0 +1,46 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: whitesmoke;
+}
+
+header, footer {
+    background: navy;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+section {
+    background: white;
+    margin: 8px;
+    padding: 12px;
+}
+
+h2, h3 {
+    color: navy;
+}
+
+.about {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.profile {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid navy;
+}
+
+.education {
+    display: flex;
+    gap: 10px;
+}
+
+.education div, .project {
+    background: aliceblue;
+    padding: 10px;
+    border-left: 4px solid navy;
+}
